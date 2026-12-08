@@ -38,6 +38,6 @@ I build production-grade **AI agent systems**, **local-first LLM infrastructure*
 ---
 
 ### 📫 Connect & Collaborate
-- **LinkedIn:** [linkedin.com/in/amrit-ujjwal-a540523b8](https://www.linkedin.com/in/amrit-ujjwal-a540523b8/)
+- **LinkedIn:** [linkedin.com/in/amrit-ujjwal](https://www.linkedin.com/in/amrit-ujjwal/)
 - **Kaggle:** [kaggle.com/amritujjwal](https://www.kaggle.com/amritujjwal)
 - **Email:** [ujjwalamrit15@gmail.com](mailto:ujjwalamrit15@gmail.com)
